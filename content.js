@@ -25,7 +25,7 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "60% 50%",
     "mobileObjectPosition": "70% 50%"
   },
-  "siteUrl": "https://nhatrang-2024.chris-ingunbi.chatgpt.site",
+  "siteUrl": "https://ingunbi.github.io/2024-08-20-nhatrang",
   "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
   "notes": [
     {
