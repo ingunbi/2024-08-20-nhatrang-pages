@@ -25,8 +25,8 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "60% 50%",
     "mobileObjectPosition": "70% 50%"
   },
-  "siteUrl": "https://ingunbi.github.io/2024-08-20-nhatrang",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
+  "siteUrl": "https://ingunbi.github.io/2024-08-20-nhatrang-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys",
   "notes": [
     {
       "title": "일곱 날의 나트랑",
